@@ -1,3 +1,5 @@
+```txt
 chatterbot==1.0.5
 chatterbot_corpus==1.2.2
 requests
+```
